@@ -17,7 +17,7 @@ export class User {
   @Column()
   password: string;
 
-  @Column({ name: 'refresh_token', nullable: true })
+  @Column({ name: 'refresh_token', type: 'varchar', nullable: true })
   refreshToken: string | null;
 
   @CreateDateColumn({ name: 'created_at' })
